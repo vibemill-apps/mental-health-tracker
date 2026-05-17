@@ -29,7 +29,7 @@ export default function Home() {
   const baseline = data[0]
 
   return (
-    <main className="max-w-2xl mx-auto px-3 py-12 font-serif text-gray-900 leading-relaxed">
+    <main className="max-w-2xl mx-auto px-4 py-12 font-serif text-gray-900 leading-relaxed">
       {/* Headline */}
       <h1 className="text-4xl font-bold tracking-tight text-gray-900 mb-3 leading-tight">
         {headline}
